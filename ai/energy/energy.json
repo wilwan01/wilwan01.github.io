@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-13",
+ "as_of": "2026-11-29",
  "scope": {
   "zh": "把数据中心用电预测、电网价格信号、具体站点与需求响应协议和供应链公司的说法放在一起。本页不含逐站点完整名单、PUE 或水资源数据。 本轮2026-11-12仅对选定条目补证或更新；其余内容保留历史日期，完整覆盖尚未完成。",
   "en": "Data-centre electricity forecasts, grid price signals, specific sites and demand-response agreements and what supply-chain companies said, side by side. It does not include a complete site list, PUE or water data. The 12 November 2026 review updates selected entries only; other content retains historical dates and complete coverage remains pending."
@@ -387,15 +387,49 @@
      "B6"
     ]
    }
+  },
+  {
+   "id": "E08",
+   "group": "grid",
+   "date": "2026-11-24",
+   "title": {
+    "zh": "英国数据中心接网：区分可中断接入与可靠供电日期",
+    "en": "UK data centres: firm and non-firm grid connection dates"
+   },
+   "summary": {
+    "zh": "英国能源部在议会答复中表示，项目方、电网公司和 NESO 可协商可中断的提前接网，待所需电网设施就绪后转为可靠接入。政府还重申，拟在 2030 年后按区域基础设施约束安排数据中心接网。",
+    "en": "The UK energy minister said developers, network companies and NESO can agree an earlier non-firm connection that becomes firm once the necessary network is in place. The government reiterated its intention to align data centre connections with regional infrastructure limits after 2030."
+   },
+   "facts": [],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "UK House of Commons, written answers on energy and grid connections",
+     "url": "https://qna.files.parliament.uk/qnadailyreports/Written-Questions-Answers-Statements-Daily-Report-Commons-2026-11-24.pdf",
+     "type": "primary",
+     "published_at": "2026-11-24",
+     "read_at": "2026-11-29",
+     "locator": "pp. 78–79, questions 43740 and 44840, answers by Michael Shanks",
+     "reading_scope": "Both questions and answers. Project connection contracts were outside the review."
+    }
+   ],
+   "caveat": {
+    "zh": "答复未给出具体站点的可用兆瓦数、限电时数或转为可靠供电的日期；容量规划仍须核对接网合同。",
+    "en": "The answers give no site-specific MW, curtailment hours or firm-service date. Capacity planning still requires the project connection agreement."
+   },
+   "links": {
+    "terms": [],
+    "bridge": []
+   }
   }
  ],
  "refresh_coverage": {
-  "cutoff": "2026-11-12T11:19:08+00:00",
+  "cutoff": "2026-11-29",
   "status": "partial",
   "note": {
-   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。",
-   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates."
+   "en": "UK grid-connection evidence reviewed. Other energy records retain their individual dates.",
+   "zh": "核查了英国数据中心接网口径。其余记录保留各自的核查日期。"
   },
-  "record": "research/weekly-20261112.json"
+  "record": "research/weekly-20261129.json"
  }
 }
