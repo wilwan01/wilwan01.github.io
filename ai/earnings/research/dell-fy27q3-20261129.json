@@ -1,0 +1,55 @@
+{
+  "run_id": "earnings-dell-20261129",
+  "cutoff": "2026-11-29",
+  "timezone": "Europe/London",
+  "scope": "Partial recovery of the weekly earnings review. Dell results and one main-call exchange reviewed.",
+  "financial_disclosures": [
+    {
+      "id": "DELL_2027Q3_results_20261124",
+      "company": "Dell Technologies",
+      "ticker": "DELL",
+      "period": "FY2027 Q3",
+      "period_end": "2026-10-30",
+      "release_date": "2026-11-24",
+      "event_type": "quarterly_results",
+      "currency": "USD",
+      "unit": "billions",
+      "reported_actuals": {
+        "revenue": 54.937,
+        "isg_revenue": 41.974,
+        "ai_optimized_servers_revenue": 22.031,
+        "traditional_servers_and_networking_revenue": 15.013,
+        "storage_revenue": 4.93
+      },
+      "management_reported": {
+        "ai_orders": 60.2,
+        "ending_ai_backlog": 132.3
+      },
+      "management_guidance": {
+        "period": "FY2027",
+        "ai_optimized_servers_revenue_previous": 74,
+        "ai_optimized_servers_revenue_updated": 78
+      },
+      "source": "https://investors.delltechnologies.com/sec-filings/all-sec-filings/content/0001571996-26-000050/exhibit991earnings8kq3fy27.htm",
+      "locator": "Third-Quarter Summary, Infrastructure Solutions Group, Full-Year Guidance, and segment results table"
+    }
+  ],
+  "selected_exchange": {
+    "event_id": "DELL_2027Q3_main_20261124",
+    "analyst": "Katherine Murphy",
+    "affiliation_at_call": "Goldman Sachs",
+    "respondent": "Jeff Clarke, Vice Chairman and COO",
+    "source": "https://investors.delltechnologies.com/_assets/_cac01c4da0e7778d74f7b09565184580/delltechnologies/db/3595/34778/webcast_transcript/Q3_FY27_Transcript.pdf",
+    "locator": "Exchange after Wamsi Mohan and before Erik Woodring, Murphy question and Clarke reply.",
+    "question": "How much traditional-server growth came from units versus price, and did storage attach or wafer allocation help share?",
+    "management_response": "Server unit volume fell. Total cores shipped and DRAM per server rose sequentially and year over year. Clarke described more storage content and a shift toward larger systems. He did not quantify the revenue effects of price, volume and mix.",
+    "answer_status": "partial",
+    "interpretation": "Track sockets, cores, memory capacity and price per configuration separately before using combined traditional-server and networking revenue as a CPU-demand proxy.",
+    "limits": "No measured customer-utilization data, CPU-only revenue figure or independent performance verification. This single exchange does not establish a recurring individual analyst pattern."
+  },
+  "resume": [
+    "Verify remaining issuer windows against their last successful coverage checkpoints.",
+    "Reconcile the selected exchange and results with the earnings corpus, progression, search index and validation scripts before counting them as published.",
+    "Resume analyst profiles and challenge cards from the existing atlas. This checkpoint advances no other issuer or analyst coverage dates."
+  ]
+}

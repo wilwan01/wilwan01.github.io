@@ -1,0 +1,21 @@
+{
+  "research_cutoff": "2026-11-29",
+  "module": "architecture-notes",
+  "note": "E09",
+  "check_status": "selected_primary_evidence",
+  "sources": [
+    {
+      "id": "kon-jain-duoarch-20261124",
+      "authors": "Patrick Tser Jern Kon, Akanksha Jain and coauthors",
+      "publication_date": "2026-11-24",
+      "title": "Discovering Bandwidth-Efficient Prefetchers to Shrink the Cache Hierarchy",
+      "url": "https://arxiv.org/abs/2611.31983",
+      "body_read_via": "https://borowiecki.dev/pdf/2611.31983",
+      "source_type": "author preprint, mirrored PDF",
+      "actual_read_range": "Abstract, contributions, baseline description, §5.1 and Figure 6.",
+      "claim": "At half LLC, simulated aggregate performance +0.88% versus the original full-cache baseline. Figure 6b shows +2.2% full-bandwidth single core, −1.1% bandwidth-limited single core, +1.5% four-core. Halving both L2 and LLC yields −6.2% overall."
+    }
+  ],
+  "boundary": "DPC4 simulations. Fleet p99, energy savings, implementation timing and yield were not measured.",
+  "next_action": "Replay service mixes at fixed core and channel counts and measure maximum throughput under a fixed p99 SLO."
+}

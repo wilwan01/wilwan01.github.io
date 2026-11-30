@@ -2,6 +2,7 @@ const {chromium}=require('playwright');
 const fs=require('node:fs'), assert=require('node:assert/strict');
 (async()=>{
  const browser=await chromium.launch(), base='http://127.0.0.1:8765';
+ const expectedCompanies=JSON.parse(fs.readFileSync('ai/analysts/corpus.json','utf8')).counts.companies;
  const report={sha:process.env.TESTED_SHA,observedAt:new Date().toISOString(),rows:[]};
  try {
  for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
@@ -18,7 +19,7 @@ const fs=require('node:fs'), assert=require('node:assert/strict');
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false);
   await page.screenshot({path:`browser-results/customers-${viewport.width}.png`});
   await page.goto(base+'/ai/earnings/',{waitUntil:'networkidle'});
-  assert.equal(await page.locator('#coverage tbody tr').count(),35);
+  assert.equal(await page.locator('#coverage tbody tr').count(),expectedCompanies);
   const archive=page.locator('#coverage-evidence-archive');assert.equal(await archive.evaluate(e=>e.open),false);
   const evidence=page.locator('details.coverage-evidence').first();await evidence.locator(':scope > summary').click();assert.equal(await evidence.evaluate(e=>e.open),true);
   const disclosure=evidence.locator('details.coverage-disclosure').first();await disclosure.locator(':scope > summary').click();assert.equal(await disclosure.evaluate(e=>e.open),true);assert(await disclosure.locator('a[href^="https://"]').count()>0);
@@ -28,7 +29,7 @@ const fs=require('node:fs'), assert=require('node:assert/strict');
    await page.goto(base+'/ai/search.html',{waitUntil:'networkidle'});await page.waitForFunction(()=>document.querySelector('#count').textContent.includes('entries indexed'));
    await page.locator('#q').fill(name);const link=page.locator(`#results a[href="/ai/customers/#${id}"]`);assert.equal(await link.count(),1);await link.click();await page.locator('#'+id).waitFor({state:'visible'});
   }
-  assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);report.rows.push({viewport,customers:19,companies:35,evidenceExpansion:true,legacyAnchor:true,search:true,errors,failed});await page.close();
+  assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);report.rows.push({viewport,customers:19,companies:expectedCompanies,evidenceExpansion:true,legacyAnchor:true,search:true,errors,failed});await page.close();
  }
  report.status='passed';
  }catch(e){report.status='failed';report.error=e.stack;throw e}
