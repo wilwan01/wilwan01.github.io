@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-23",
+ "as_of": "2026-12-12",
  "scope": {
   "zh": "财报日期来自站内财报刷新台账；其他条目为带来源的会议、电网与基准节点。11月12日增量核验不表示全部历史条目已重核。",
   "en": "Earnings dates use the site refresh ledger; other entries are sourced conference, grid and benchmark milestones. The November 12 increment does not reverify every historical entry."
@@ -483,14 +483,15 @@
     "derivatives",
     "pricing"
    ],
-   "url": "https://www.fia.org/fia/events/futures-options-expo",
+   "url": "https://www.fia.org/fia/events/futures-options-expo#/thread/compute",
    "note": {
-    "zh": "芝加哥 Sheraton Grand Chicago Riverwalk；日期与场地已核。关注衍生品交易、清算与市场基础设施；算力专场尚未核实。",
-    "en": "Sheraton Grand Chicago Riverwalk, Chicago; dates and venue verified. Watch derivatives trading, clearing and market infrastructure; a compute-specific session is not verified."
+    "zh": "芝加哥 Sheraton Grand Chicago Riverwalk；已结束。11月4日两场算力期货专场：“Compute Futures: A New Asset Class”（Compute Desk、NativX、Silicon Data、ORNN）与“Compute Futures: Prepare for Takeoff”（Architect、Nodal、CME、ICE、BGC）。CME 称正就与 Silicon Data 合作的合约向监管机构申请批准。",
+    "en": "Sheraton Grand Chicago Riverwalk, Chicago; past. Two compute-futures sessions on November 4: \"Compute Futures: A New Asset Class\" (Compute Desk, NativX, Silicon Data, ORNN) and \"Compute Futures: Prepare for Takeoff\" (Architect, Nodal, CME, ICE, BGC). CME said it is working with its regulator towards approval of its contract built with Silicon Data."
    },
    "cat": "compute-finance",
    "evidence": "primary-read",
-   "links": {}
+   "links": {},
+   "checked_at": "2026-12-12"
   },
   {
    "id": "CF04",
@@ -1045,6 +1046,131 @@
     "en": "The rule summary says a licence is needed within 90 days of the effective date; 17 Feb 2027 is our computation, not a date the rule states."
    },
    "links": {}
+  },
+  {
+   "id": "K32",
+   "date": "2027-01-17",
+   "end": "2027-01-20",
+   "cat": "conference",
+   "title": {
+    "zh": "PTC'27（檀香山）",
+    "en": "PTC'27 (Honolulu)"
+   },
+   "evidence": "secondary",
+   "url": "https://baxtel.com/events?page=3",
+   "note": {
+    "zh": "太平洋电信理事会年会，Hilton Hawaiian Village。数字基础设施、亚太容量与新云融资；日期来自行业活动列表，未在主办方页面逐字核对。",
+    "en": "Pacific Telecommunications Council annual conference at the Hilton Hawaiian Village. Digital infrastructure, APAC capacity and neocloud financing; dates from industry event listings, not checked on the organiser page."
+   },
+   "links": {},
+   "checked_at": "2026-12-12"
+  },
+  {
+   "id": "CF05",
+   "date": "2027-03-07",
+   "end": "2027-03-10",
+   "cat": "compute-finance",
+   "title": {
+    "zh": "FIA Boca 2027（全球清算市场大会）",
+    "en": "FIA Boca 2027 (Global Cleared Markets Conference)"
+   },
+   "location": "The Boca Raton, Boca Raton, FL",
+   "topics": [
+    "derivatives"
+   ],
+   "url": "https://www.fia.org/boca",
+   "evidence": "primary-located",
+   "note": {
+    "zh": "FIA 旗舰会议，交易所与清算机构高层。报名已满，仅可排队候补。算力期货议程尚未公布。",
+    "en": "FIA's flagship conference for exchange and clearing leadership. Registration has reached capacity; waitlist only. No compute-futures agenda published yet."
+   },
+   "links": {},
+   "checked_at": "2026-12-12"
+  },
+  {
+   "id": "CF06",
+   "date": "2027-04-26",
+   "end": "2027-04-28",
+   "cat": "compute-finance",
+   "title": {
+    "zh": "FT 大宗商品全球峰会（洛桑）",
+    "en": "FT Commodities Global Summit (Lausanne)"
+   },
+   "location": "Beau-Rivage Palace, Lausanne",
+   "topics": [
+    "derivatives"
+   ],
+   "url": "https://liquidityfinder.com/events/ft-commodities-global-summit-2027",
+   "evidence": "secondary",
+   "note": {
+    "zh": "大宗商品交易商、生产商与融资方。尚未公布算力议程；与算力的关联（电力、内存与GPU作为一篮子成本）为本站研究方向。日期来自活动聚合站。",
+    "en": "Commodity traders, producers and financiers. No compute agenda announced; the compute angle (power, memory and GPUs as one cost basket) is an editorial research angle. Dates from an event aggregator."
+   },
+   "links": {},
+   "checked_at": "2026-12-12"
+  },
+  {
+   "id": "K33",
+   "date": "2027-06-02",
+   "end": "2027-06-04",
+   "cat": "conference",
+   "title": {
+    "zh": "Datacloud Global Congress 2027（戛纳）",
+    "en": "Datacloud Global Congress 2027 (Cannes)"
+   },
+   "evidence": "secondary",
+   "url": "https://baxtel.com/events/datacloud-global-congress-2027",
+   "note": {
+    "zh": "欧洲数据中心与AI基础设施交易会议，戛纳电影节宫。议程包括新一代融资与基础设施资本市场；日期来自行业活动列表。",
+    "en": "Europe's main data-centre and AI-infrastructure deal event, Palais des Festivals, Cannes. Agenda includes next-generation financing and infrastructure capital markets; dates from industry event listings."
+   },
+   "links": {},
+   "checked_at": "2026-12-12"
+  },
+  {
+   "id": "CF07",
+   "date": "2027-06-14",
+   "end": "2027-06-16",
+   "cat": "compute-finance",
+   "title": {
+    "zh": "FIA IDX 2027（伦敦国际衍生品博览会）",
+    "en": "FIA IDX 2027 (International Derivatives Expo, London)"
+   },
+   "location": "London; venue unverified / 会场待核",
+   "topics": [
+    "derivatives"
+   ],
+   "url": "https://www.fia.org/fia/events",
+   "evidence": "primary-located",
+   "note": {
+    "zh": "欧洲交易所、清算所与交易机构。算力期货议程尚未公布。",
+    "en": "European exchanges, clearing houses and trading firms. No compute-futures agenda published yet."
+   },
+   "links": {},
+   "checked_at": "2026-12-12"
+  },
+  {
+   "id": "CF08",
+   "date": "2027-10-19",
+   "end": "2027-10-21",
+   "cat": "compute-finance",
+   "title": {
+    "zh": "FIA Futures & Options Expo 2027",
+    "en": "FIA Futures & Options Expo 2027"
+   },
+   "location": "Chicago; venue unverified / 会场待核",
+   "topics": [
+    "derivatives",
+    "pricing"
+   ],
+   "url": "https://www.fia.org/upcoming-events",
+   "evidence": "primary-located",
+   "note": {
+    "zh": "FIA 将预测市场、全天候交易、算力期货与AI列为2027年主题。2026届设有两场算力期货专场。",
+    "en": "FIA names prediction markets, round-the-clock trading, compute futures and AI as themes for 2027. The 2026 edition had two dedicated compute-futures sessions."
+   },
+   "links": {},
+   "checked_at": "2026-12-12"
   }
  ],
  "finance_subcategories": [
