@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-12-21",
+ "as_of": "2026-12-25",
  "scope": {
   "zh": "谁在买、为何买、怎么付钱：十五个买家／云运营商的资本开支、财报问答或服务模式，加四个跨公司主题。2026-10-18复核C02–C04；金额均为美元。先区分自然年/财年、现金购置/融资租赁新增资产/租赁本金及多年承诺，再作比较；本页不汇总为统一的AI资本开支总额。客户集中度未纳入。 本轮2026-11-12仅对选定条目补证或更新；其余内容保留历史日期，完整覆盖尚未完成。 新增Nebius、Lambda、Fluidstack、GMI Cloud、IREN、Crusoe为服务模式核查，不是财报覆盖扩容；云运营商既供应租赁算力也汇聚上游采购，客户支出与运营商投入不可重复加总。",
   "en": "Who buys, why, and how they pay: capex, Q&A or service models for fifteen buyers/cloud operators plus four themes. C02–C04 reviewed 2026-10-18; amounts in USD. Distinguish calendar/fiscal years, cash purchases, finance-lease additions, lease principal and multi-year commitments before comparing. No normalized AI-capex total or customer-concentration dataset is provided. The 12 November 2026 review updates selected entries only; other content retains historical dates and complete coverage remains pending. Nebius, Lambda, Fluidstack, GMI Cloud, IREN and Crusoe additions cover service models, not expanded earnings coverage; cloud operators supply rental compute and aggregate upstream procurement, so tenant spend and provider investment must not be double-counted."
@@ -417,15 +417,17 @@
     }
    ],
    "caveat": {
-    "zh": "事实取自公司电话会文字稿；新闻稿与 10-Q 未读。下方问答链接为 9 月 Q1 电话会，尚未纳入 12 月问答（账本未刷新）。次级来源对季度资本开支有 $30.8B 与 $31B 两种取整，此处用管理层口述的 $31B。",
-    "en": "Facts come from the company's call transcript; the press release and 10-Q were not read. The linked Q&A ids are from the September Q1 call; the December Q&A is not yet in the ledger. Secondary sources round quarterly capex as $30.8B or $31B; this page uses management's spoken $31B."
+    "zh": "事实取自公司电话会文字稿；新闻稿与 10-Q 未读。问答链接含 9 月 Q1 电话会与 12 月 Q2 电话会的两则问答（QA253、QA254），并非 Q2 全部问答。次级来源对季度资本开支有 $30.8B 与 $31B 两种取整，此处用管理层口述的 $31B。",
+    "en": "Facts come from the company's call transcript; the press release and 10-Q were not read. Linked Q&A covers the September Q1 call and two exchanges from the December Q2 call (QA253, QA254), not the whole Q2 Q&A. Secondary sources round quarterly capex as $30.8B or $31B; this page uses management's spoken $31B."
    },
    "links": {
     "earnings": [
      "QA093",
      "QA094",
      "QA095",
-     "QA096"
+     "QA096",
+     "QA253",
+     "QA254"
     ],
     "bridge": [
      "B2"
@@ -1185,8 +1187,8 @@
   "cutoff": "2026-11-12T11:19:08+00:00",
   "status": "partial",
   "note": {
-   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。 2026-11-13：已用官方 Q3 发布稿/电话会更新 Alphabet、Microsoft、Amazon、CoreWeave；Oracle（12月）与中国买家（Baidu 11-16、Alibaba 11-19）待发布。 2026-11-23：已用官方发布稿更新阿里巴巴（C07）与腾讯（C08）；百度（C09）已用第三方镜像的发布稿文字更新（官方页面403，不含资本开支数字）；Oracle 12月、HPE 11月23日、Dell 11月24日待发布。 2026-12-21：Oracle（C05）已用官方电话会文字稿更新；HPE、Dell、Marvell、Micron 的官方稿待读。",
-   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates. 13 Nov: Alphabet, Microsoft, Amazon and CoreWeave updated from official Q3 releases and call text; Oracle (December) and the China buyers (Baidu 16 Nov, Alibaba 19 Nov) are still pending. 23 Nov: Alibaba (C07) and Tencent (C08) updated from official releases; Baidu (C09) updated from the release text on a third-party mirror (official page 403; no capex figure); Oracle (December), HPE (23 Nov) and Dell (24 Nov) are pending. 21 Dec: Oracle (C05) updated from the official call transcript; HPE, Dell, Marvell and Micron primaries still unread."
+   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。 2026-11-13：已用官方 Q3 发布稿/电话会更新 Alphabet、Microsoft、Amazon、CoreWeave；Oracle（12月）与中国买家（Baidu 11-16、Alibaba 11-19）待发布。 2026-11-23：已用官方发布稿更新阿里巴巴（C07）与腾讯（C08）；百度（C09）已用第三方镜像的发布稿文字更新（官方页面403，不含资本开支数字）；Oracle 12月、HPE 11月23日、Dell 11月24日待发布。 2026-12-21：Oracle（C05）已用官方电话会文字稿更新；HPE、Dell、Marvell、Micron 的官方稿待读。 2026-12-25 更正：Marvell 与 Micron 的官方稿已于 12-24 读入账本；C05 已链接 12 月问答。",
+   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates. 13 Nov: Alphabet, Microsoft, Amazon and CoreWeave updated from official Q3 releases and call text; Oracle (December) and the China buyers (Baidu 16 Nov, Alibaba 19 Nov) are still pending. 23 Nov: Alibaba (C07) and Tencent (C08) updated from official releases; Baidu (C09) updated from the release text on a third-party mirror (official page 403; no capex figure); Oracle (December), HPE (23 Nov) and Dell (24 Nov) are pending. 21 Dec: Oracle (C05) updated from the official call transcript; HPE, Dell, Marvell and Micron primaries still unread. Correction, 25 Dec: the Marvell and Micron primaries were read into the ledger on 24 Dec; C05 now links the December Q&A."
   },
   "record": "research/weekly-20261112.json"
  }
