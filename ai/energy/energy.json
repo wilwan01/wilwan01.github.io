@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-29",
+ "as_of": "2026-12-28",
  "scope": {
   "zh": "把数据中心用电预测、电网价格信号、具体站点与需求响应协议和供应链公司的说法放在一起。本页不含逐站点完整名单、PUE 或水资源数据。 本轮2026-11-12仅对选定条目补证或更新；其余内容保留历史日期，完整覆盖尚未完成。",
   "en": "Data-centre electricity forecasts, grid price signals, specific sites and demand-response agreements and what supply-chain companies said, side by side. It does not include a complete site list, PUE or water data. The 12 November 2026 review updates selected entries only; other content retains historical dates and complete coverage remains pending."
@@ -150,6 +150,10 @@
     {
      "zh": "峰值预测到2036年上调约66,000 MW，主要来自退役、电气化与拟建数据中心。",
      "en": "Peak forecasts rose by about 66,000 MW by 2036, driven by retirements, electrification and proposed data centres."
+    },
+    {
+     "zh": "更正（2026-12-28）：价格区间按 ICAP 设定，换算成 UCAP 的数值逐年变化；$325 是2028/29的 UCAP 值，2029/30 的上限为 $337.83/MW-日（见 E09）。",
+     "en": "Correction (28 Dec 2026): the collar is set in ICAP terms, so its UCAP value changes by year; $325 was the 2028/29 UCAP value and the 2029/30 cap was $337.83/MW-day (see E09)."
     }
    ],
    "evidence": "secondary",
@@ -178,6 +182,15 @@
      "label": "OPIS: PJM 2028/2029 auction clears at price cap for third time",
      "url": "https://www.opis.com/resources/energy-market-news-from-opis/pjms-2028-2029-capacity-auction-clears-at-price-cap-for-third-time/",
      "type": "trade-press"
+    },
+    {
+     "label": "PJM 2029/2030 Base Residual Auction report",
+     "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+     "type": "primary",
+     "published_at": "2026-12-22",
+     "read_at": "2026-12-28",
+     "locator": "p. 4, footnote 4",
+     "reading_scope": "Footnote on the ICAP basis of the cap; report otherwise searched only"
     }
    ],
    "caveat": {
@@ -194,23 +207,40 @@
   {
    "id": "E04",
    "group": "site",
-   "date": "2026-04-23",
+   "date": "2026-12-14",
    "title": {
-    "zh": "Stargate Abilene：0.3–0.6 GW在运行，目标1.2 GW",
-    "en": "Stargate Abilene: 0.3–0.6 GW operating, 1.2 GW target"
+    "zh": "Stargate Abilene：Oracle 称已全部交付，IT 负载 832 MW",
+    "en": "Stargate Abilene: fully delivered at 832 MW of IT load, Oracle says"
    },
    "summary": {
-    "zh": "Epoch AI 估计2026年春季 Abilene 站点已运行0.3至0.6 GW，目标约1.2 GW、预计2026年Q3前后完成；站点由 Crusoe 开发，8栋建筑，Oracle 称最终将容纳超过45万块 GB200。",
-    "en": "Epoch AI estimates Abilene was operating 0.3–0.6 GW in spring 2026 against a 1.2 GW target due around Q3 2026; developed by Crusoe, eight buildings, and Oracle says it will eventually hold more than 450,000 GB200 GPUs."
+    "zh": "Oracle 在12月14日电话会上称，德州 Abilene 园区已全部交付，455,000 块 GB200 分布在 832 MW 的 IT 负载上。IT 负载与园区总功率口径不同，不能与此前二手来源所说的 1.2 GW 目标直接相比。",
+    "en": "On its 14 December call Oracle said the Abilene, Texas campus is now fully delivered, with 455,000 GB200 GPUs across 832 MW of IT load. IT load is not the same measure as total site power, so it is not directly comparable with the 1.2 GW target cited earlier by secondary sources."
    },
    "facts": [
     {
+     "zh": "此前记录（2026年4月）：Epoch AI 估计2026年春季 Abilene 站点已运行0.3至0.6 GW，目标约1.2 GW、预计2026年Q3前后完成；站点由 Crusoe 开发，8栋建筑，Oracle 称最终将容纳超过45万块 GB200。",
+     "en": "Earlier entry (April 2026): Epoch AI estimates Abilene was operating 0.3–0.6 GW in spring 2026 against a 1.2 GW target due around Q3 2026; developed by Crusoe, eight buildings, and Oracle says it will eventually hold more than 450,000 GB200 GPUs."
+    },
+    {
      "zh": "2026年3月报道称计划中的600 MW扩建被取消，Oracle 对此表述提出异议；供电为电网加天然气涡轮。",
      "en": "Reports in March 2026 said a planned 600 MW expansion was dropped, which Oracle disputes; power comes from grid plus natural-gas turbines."
+    },
+    {
+     "zh": "管理层还称，从数据中心通电到产生收入平均不到35天。",
+     "en": "Management also said it now averages under 35 days from data-centre power availability to revenue."
     }
    ],
-   "evidence": "secondary",
+   "evidence": "primary-read",
    "sources": [
+    {
+     "label": "Oracle Q2 FY2027 earnings call, corrected transcript",
+     "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf",
+     "type": "primary",
+     "published_at": "2026-12-14",
+     "read_at": "2026-12-28",
+     "locator": "Prepared remarks (Hilary Maxson, Clayton Magouyrk)",
+     "reading_scope": "Selected passages; not audio-verified"
+    },
     {
      "label": "Epoch AI: OpenAI Stargate, where the US sites stand",
      "url": "https://epoch.ai/blog/openai-stargate-where-the-us-sites-stand",
@@ -228,8 +258,8 @@
     }
    ],
    "caveat": {
-    "zh": "各来源对“当前已运行容量”不一致；0.6 GW是估计。其他 Stargate 站点未覆盖。",
-    "en": "Sources disagree on current operating capacity and 0.6 GW is an estimate. Other Stargate sites are not covered."
+    "zh": "交付状态为公司陈述，未经独立核查；此前估计的口径与日期不同。其他 Stargate 站点未覆盖。",
+    "en": "Delivery status is the company’s statement and was not independently checked; earlier estimates differ in measure and date. Other Stargate sites are not covered."
    },
    "links": {
     "earnings": [
@@ -421,15 +451,63 @@
     "terms": [],
     "bridge": []
    }
+  },
+  {
+   "id": "E09",
+   "group": "grid",
+   "date": "2026-12-22",
+   "title": {
+    "zh": "PJM 2029/30 容量拍卖：触顶 $337.83/MW-日，缺口扩大到 16,313 MW",
+    "en": "PJM 2029/30 capacity auction: clears at the $337.83/MW-day cap, 16,313 MW short"
+   },
+   "summary": {
+    "zh": "结果于12月22日公布：拍卖以联邦批准的价格上限在全区域出清，采购 131,466 MW（UCAP），仍比可靠性要求少 16,313 MW，缺口是此前两次的两倍以上。预测峰值负荷 171,916 MW，比上一次拍卖所用预测高约 6,000 MW，PJM 称主要但不完全由数据中心建设推动。",
+    "en": "Results published 22 December: the auction cleared at the federally approved cap across the region and secured 131,466 MW (UCAP), leaving the total 16,313 MW short of the reliability requirement, more than double the shortfall of each of the previous two auctions. Forecast peak load is 171,916 MW, about 6,000 MW above the forecast used in the previous auction, driven primarily but not entirely by data-centre development in PJM’s account."
+   },
+   "facts": [
+    {
+     "zh": "实际备用率：全 RTO 8.0%（容量市场口径 7.1%），目标 20.4%。",
+     "en": "Actual reserve margin: 8.0% for the total RTO (7.1% for the capacity market) against a 20.4% target."
+    },
+    {
+     "zh": "出清总值162亿美元（2028/29为164亿美元）；PJM 称这并非用户最终支付额。",
+     "en": "Cleared value of $16.2 billion against $16.4 billion in 2028/29; PJM says this is not what consumers ultimately pay."
+    },
+    {
+     "zh": "PJM 提议3月启动可靠性后备采购（待 FERC 批准），并拟对未自带容量的新增大负荷提供非固定输电服务（在切居民负荷前先断开）；并警告输电和发电受限地区最早2027年夏季高峰日可能出现受控停电。",
+     "en": "PJM proposes a reliability backstop procurement from March (subject to FERC approval) and non-firm service under which new large loads without their own capacity would disconnect before residential customers are shed, and warns of possible controlled outages on peak days in constrained areas as early as summer 2027."
+    }
+   ],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "PJM news release: 2029/2030 Base Residual Auction",
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+     "type": "primary",
+     "published_at": "2026-12-22",
+     "read_at": "2026-12-28",
+     "locator": "pp. 1–4",
+     "reading_scope": "The news release"
+    }
+   ],
+   "caveat": {
+    "zh": "仅为单一区域；对可靠性目标的缺口不等于停电预测，批发容量价格也不直接等于电费变化。",
+    "en": "One region only; a shortfall against a reliability target is not a forecast of outages, and capacity prices do not translate directly into bills."
+   },
+   "links": {
+    "terms": [
+     "capacity-auction"
+    ]
+   }
   }
  ],
  "refresh_coverage": {
-  "cutoff": "2026-11-29",
+  "cutoff": "2026-12-28T10:21:00+00:00",
   "status": "partial",
   "note": {
-   "en": "UK grid-connection evidence reviewed. Other energy records retain their individual dates.",
-   "zh": "核查了英国数据中心接网口径。其余记录保留各自的核查日期。"
+   "zh": "核查了英国数据中心接网口径。其余记录保留各自的核查日期。 2026-12-28：新增 PJM 2029/30 拍卖（E09），按 Oracle 电话会更新 Abilene（E04），更正 E03 的价格上限口径。",
+   "en": "UK grid-connection evidence reviewed. Other energy records retain their individual dates. 28 Dec: added the PJM 2029/30 auction (E09), updated Abilene from Oracle’s call (E04) and corrected the price-cap basis in E03."
   },
-  "record": "research/weekly-20261129.json"
+  "record": "research/weekly-20261228.json"
  }
 }
