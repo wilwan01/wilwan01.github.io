@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-13",
+ "as_of": "2026-12-28",
  "scope": {
   "zh": "追踪与AI基础设施直接相关的开放标准、联盟与厂商互连项目：它们决定芯粒、内存、纵向/横向网络如何互联。每条标注版本日期、证据级别与未核实之处。 本轮2026-11-12仅对选定条目补证或更新；其余内容保留历史日期，完整覆盖尚未完成。",
   "en": "Tracks open standards, consortia and vendor interconnect programmes that bear on AI infrastructure: how chiplets, memory and scale-up / scale-out networks connect. Each entry carries a version date, an evidence level and what was not verified. The 12 November 2026 review updates selected entries only; other content retains historical dates and complete coverage remains pending."
@@ -114,8 +114,8 @@
    "layer": "scale-out",
    "date": "2025-06-11",
    "status": {
-    "zh": "1.0 规范发布（其后另有点版本）",
-    "en": "1.0 released (point releases followed)"
+    "zh": "1.0 规范发布；1.1 于2026年10月12日发布（见 S14）",
+    "en": "1.0 released; 1.1 followed on 12 October 2026 (see S14)"
    },
    "summary": {
     "zh": "以以太网为基础的通信栈，覆盖网卡、交换机、光模块与线缆等各层；把现代RDMA带到以太网与IP，并强调到百万级端点的端到端扩展与多厂商互操作。",
@@ -734,6 +734,100 @@
      "B7"
     ]
    }
+  },
+  {
+   "id": "S13",
+   "name": "UCIe 4.0",
+   "org": "UCIe Consortium",
+   "layer": "chiplet",
+   "date": "2026-11-12",
+   "date_note": {
+    "zh": "发布日期11月12日取自其他行业报道；所读转载页日期为11月13日。",
+    "en": "The 12 November release date comes from other trade coverage; the reproduced release page is dated 13 November."
+   },
+   "status": {
+    "zh": "4.0 规范发布",
+    "en": "4.0 specification released"
+   },
+   "summary": {
+    "zh": "新增 SoC 与存储逻辑芯粒之间的标准化封装内存链路 UCIe.mem（数据效率最高93.75%，裸片边缘带宽密度约2.5 TB/s/mm）；可选功耗优化配置，称在64 GT/s 下能效提升30–80%；改进 UCIe-S 48/64 GT/s 凸点图（边缘带宽密度约+20%，面积带宽密度约+10%）；增加芯粒状态可信上报、带完整性保护的管理通道，以及面向车用的链路健康监测。",
+    "en": "Adds UCIe.mem, a standardised on-package memory link between SoCs and memory logic chiplets (data efficiency up to 93.75%, about 2.5 TB/s/mm of die-edge bandwidth density); an optional power-optimised profile said to give 30–80% better energy efficiency at 64 GT/s; an enhanced UCIe-S bump map at 48 and 64 GT/s (about 20% more shoreline and 10% more area bandwidth density); trusted reporting of chiplet state; integrity-protected management channels; and link-health monitoring aimed at automotive use."
+   },
+   "facts": [
+    {
+     "zh": "48 与 64 GT/s 数据速率来自 UCIe 3.0（S03），并非 4.0 新增；上述数字均为联盟自述。",
+     "en": "The 48 and 64 GT/s data rates come from UCIe 3.0 (S03), not 4.0; all figures are the consortium’s own."
+    }
+   ],
+   "evidence": "secondary-authoritative",
+   "sources": [
+    {
+     "label": "I-Connect007: UCIe Consortium releases 4.0 specification (consortium release)",
+     "url": "https://iconnect007.com/article/152384/ucie-consortium-releases-40-specification-for-systemlevel-integration/152381/smt",
+     "type": "news",
+     "read_at": "2026-12-28",
+     "locator": "Release text"
+    }
+   ],
+   "caveat": {
+    "zh": "所读为行业媒体转载的联盟新闻稿；uciexpress.org 拒绝自动访问（403），规范本身未读。",
+    "en": "Read as the consortium’s release reproduced by a trade outlet; uciexpress.org refused automated access (403) and the specification was not read."
+   },
+   "links": {
+    "terms": [
+     "ucie",
+     "chiplet"
+    ],
+    "bridge": [
+     "B5"
+    ]
+   }
+  },
+  {
+   "id": "S14",
+   "name": "Ultra Ethernet Specification 1.1",
+   "org": "Ultra Ethernet Consortium (UEC)",
+   "layer": "scale-out",
+   "date": "2026-10-12",
+   "status": {
+    "zh": "1.1 规范发布",
+    "en": "1.1 released"
+   },
+   "summary": {
+    "zh": "在 1.0 基础上增加纵向扩展支持（缩短帧间隙；统一转发头 UFH，比传统 IP 报文省20字节；面向纵向扩展端点的“Unified Local”配置与简化的写/读/原子传输），提供 Verbs 映射（UET Verbs）以便移植现有 RDMA 应用，并加入网内聚合通信、拥塞信令（CSIG）与可编程拥塞管理。",
+    "en": "Builds on 1.0 with scale-up support (a shorter inter-packet gap; a Unified Forwarding Header that saves 20 bytes against a traditional IP packet; a “Unified Local” profile with a simplified write, read and atomic transport for scale-up endpoints), a Verbs mapping (UET Verbs) to ease porting of existing RDMA applications, in-network collectives, Congestion Signaling (CSIG) and programmable congestion management."
+   },
+   "facts": [
+    {
+     "zh": "联盟称网内聚合通信可带来最高2倍的通信加速。",
+     "en": "The consortium says in-network collectives give up to a 2x communication speed-up."
+    }
+   ],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "UEC: Specification 1.1 release",
+     "url": "https://ultraethernet.org/ultra-ethernet-consortium-releases-specification-1-1-advancing-ai-and-hpc-networking/",
+     "type": "primary",
+     "published_at": "2026-10-12",
+     "read_at": "2026-12-28",
+     "locator": "Release post"
+    }
+   ],
+   "caveat": {
+    "zh": "只读发布文章，未读规范本身；性能数字为联盟自述。",
+    "en": "The release post was read, not the specification; performance figures are the consortium’s."
+   },
+   "links": {
+    "terms": [
+     "uec",
+     "scale-out",
+     "scale-up"
+    ],
+    "bridge": [
+     "B7"
+    ]
+   }
   }
  ],
  "relations": [
@@ -799,15 +893,33 @@
     "zh": "PCIe 7.0 已发布给成员；8.0 还在草案阶段，目标2028年。",
     "en": "PCIe 7.0 has been released to members; 8.0 is still a draft, targeted for 2028."
    }
+  },
+  {
+   "a": "S14",
+   "b": "S02",
+   "type": "builds-on",
+   "note": {
+    "zh": "1.1 在 1.0 之上增加纵向扩展与网内聚合等。",
+    "en": "1.1 adds scale-up support and in-network collectives on top of 1.0."
+   }
+  },
+  {
+   "a": "S14",
+   "b": "S07",
+   "type": "scale-up",
+   "note": {
+    "zh": "两者都涉及以太网纵向扩展。",
+    "en": "Both address scale-up over Ethernet."
+   }
   }
  ],
  "refresh_coverage": {
-  "cutoff": "2026-11-12T11:19:08+00:00",
+  "cutoff": "2026-12-28T10:21:00+00:00",
   "status": "partial",
   "note": {
-   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。 2026-11-13：S07更新ESUN 1.0/1.1状态；新增SPHBM4（S11）与PCIe 8.0草案（S12）。",
-   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates. 13 Nov: S07 updated for ESUN 1.0/1.1; added SPHBM4 (S11) and the PCIe 8.0 draft (S12)."
+   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。 2026-11-13：S07更新ESUN 1.0/1.1状态；新增SPHBM4（S11）与PCIe 8.0草案（S12）。 2026-12-28：补录此前遗漏的 UEC 1.1（S14）与 UCIe 4.0（S13），并更新 S02 状态。",
+   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates. 13 Nov: S07 updated for ESUN 1.0/1.1; added SPHBM4 (S11) and the PCIe 8.0 draft (S12). 28 Dec: added UEC 1.1 (S14) and UCIe 4.0 (S13), both previously missed, and updated the S02 status."
   },
-  "record": "research/weekly-20261112.json"
+  "record": "research/weekly-20261228.json"
  }
 }
