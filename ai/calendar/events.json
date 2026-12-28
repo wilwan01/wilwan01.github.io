@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-12-12",
+ "as_of": "2026-12-28",
  "scope": {
   "zh": "财报日期来自站内财报刷新台账；其他条目为带来源的会议、电网与基准节点。11月12日增量核验不表示全部历史条目已重核。",
   "en": "Earnings dates use the site refresh ledger; other entries are sourced conference, grid and benchmark milestones. The November 12 increment does not reverify every historical entry."
@@ -146,24 +146,26 @@
   },
   {
    "id": "K04",
-   "date": "2026-12-01",
-   "precision": "month",
+   "date": "2026-12-22",
    "cat": "grid",
    "title": {
-    "zh": "PJM 2029/30 容量拍卖（12月）",
-    "en": "PJM 2029/30 capacity auction (December)"
+    "zh": "PJM 2029/30 容量拍卖结果公布",
+    "en": "PJM 2029/30 capacity auction results published"
    },
-   "evidence": "secondary",
-   "url": "https://marylandmatters.org/2026/07/15/pjm-interconnection-electricity-price-hits-cap-again-in-latest-auction/",
+   "evidence": "primary-read",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
    "note": {
-    "zh": "更正：12月拍卖针对2029/30交付年度（此前误写为2030/31）；价格区间已延至该年度。2030/31拍卖目前排在2027年5月。具体日期未核实。",
-    "en": "Corrected: the December auction is for the 2029/30 delivery year (previously mislabelled 2030/31); the price collar extends to it. The 2030/31 auction is currently slated for May 2027. The exact date was not verified."
+    "zh": "触顶出清，缺口 16,313 MW（见能源页 E09）。此前按“12月”列示。",
+    "en": "Cleared at the cap, 16,313 MW short (see energy E09). Previously listed as “December”."
    },
    "links": {
     "energy": [
-     "E03"
+     "E03",
+     "E09"
     ]
-   }
+   },
+   "status": "confirmed",
+   "checked_at": "2026-12-28"
   },
   {
    "id": "K05",
@@ -1171,6 +1173,121 @@
    },
    "links": {},
    "checked_at": "2026-12-12"
+  },
+  {
+   "id": "K34",
+   "date": "2027-01-01",
+   "cat": "policy",
+   "title": {
+    "zh": "S. 6088：总统签署或否决的期限（据报道）",
+    "en": "S. 6088: President’s deadline to sign or veto (reported)"
+   },
+   "evidence": "secondary",
+   "url": "https://legis1.com/news/chip-export-bill-trump-weighs-after-congress",
+   "note": {
+    "zh": "二手报道：法案12月21日呈送总统，逾期不签不否则自动成法（见政策页 P23）。",
+    "en": "Secondary report: presented 21 December; it becomes law unless vetoed by then (see policy P23)."
+   },
+   "links": {},
+   "checked_at": "2026-12-28"
+  },
+  {
+   "id": "K35",
+   "date": "2027-01-06",
+   "end": "2027-01-09",
+   "status": "confirmed",
+   "cat": "conference",
+   "title": {
+    "zh": "CES 2027（拉斯维加斯）",
+    "en": "CES 2027 (Las Vegas)"
+   },
+   "evidence": "primary-read",
+   "url": "https://www.ces.tech/attend/keynotes/",
+   "note": {
+    "zh": "主办方主题演讲名单含 Qualcomm 与 Lenovo 首席执行官；12月28日名单中未见 NVIDIA 或 AMD。",
+    "en": "The organiser’s keynote list includes the Qualcomm and Lenovo CEOs; no NVIDIA or AMD keynote was listed on 28 December."
+   },
+   "links": {},
+   "checked_at": "2026-12-28"
+  },
+  {
+   "id": "K36",
+   "date": "2027-01-14",
+   "status": "confirmed",
+   "cat": "earnings",
+   "title": {
+    "zh": "台积电 2026 年第四季度法说会（台北 14:00）",
+    "en": "TSMC Q4 2026 earnings conference (14:00 Taipei)"
+   },
+   "evidence": "secondary-authoritative",
+   "url": "https://winvest.tw/en/News/Detail/102184",
+   "note": {
+    "zh": "依据台交所公告的转载（12月24日）；尚未列入财报刷新台账。",
+    "en": "From a reproduction of the 24 December Taiwan exchange filing; not yet in the earnings refresh ledger."
+   },
+   "links": {},
+   "checked_at": "2026-12-28"
+  },
+  {
+   "id": "K37",
+   "date": "2027-02-16",
+   "cat": "policy",
+   "title": {
+    "zh": "BIS 量子与背面供电规则评论截止",
+    "en": "Comments due on BIS quantum and backside power delivery rule"
+   },
+   "evidence": "primary-read",
+   "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf",
+   "note": {
+    "zh": "联邦公报载明评论截止2027-02-16（见政策页 P21）。",
+    "en": "The Federal Register lists comments due 16 February 2027 (see policy P21)."
+   },
+   "links": {},
+   "checked_at": "2026-12-28"
+  },
+  {
+   "id": "K38",
+   "date": "2027-03-01",
+   "precision": "month",
+   "links": {
+    "energy": [
+     "E09"
+    ]
+   },
+   "cat": "grid",
+   "title": {
+    "zh": "PJM 拟议可靠性后备采购启动（3月，待 FERC 批准）",
+    "en": "PJM proposed reliability backstop procurement (March, pending FERC)"
+   },
+   "evidence": "primary-read",
+   "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf",
+   "note": {
+    "zh": "PJM 12月22日新闻稿中的提议，尚未获批。",
+    "en": "A proposal in PJM’s 22 December release; not yet approved."
+   },
+   "checked_at": "2026-12-28"
+  },
+  {
+   "id": "K39",
+   "date": "2027-05-01",
+   "precision": "month",
+   "links": {
+    "energy": [
+     "E03"
+    ]
+   },
+   "cat": "grid",
+   "title": {
+    "zh": "PJM 2030/31 容量拍卖（暂定5月）",
+    "en": "PJM 2030/31 capacity auction (slated for May)"
+   },
+   "evidence": "secondary",
+   "url": "https://marylandmatters.org/2026/07/15/pjm-interconnection-electricity-price-hits-cap-again-in-latest-auction/",
+   "note": {
+    "zh": "来自此前记录的二手来源，未在 PJM 官方日程核对。",
+    "en": "From the secondary source previously noted; not checked against PJM’s official schedule."
+   },
+   "checked_at": "2026-12-28"
   }
  ],
  "finance_subcategories": [

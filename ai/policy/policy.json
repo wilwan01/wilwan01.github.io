@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-23",
+ "as_of": "2026-12-28",
  "scope": {
   "zh": "聚焦影响AI芯片、存储、设备与材料的出口管制、关税、产业政策与反垄断事件；不含AI模型监管（如欧盟AI法案）。条目按日期排列，每条标注证据级别与未核实之处。 本轮2026-11-12仅对选定条目补证或更新；其余内容保留历史日期，完整覆盖尚未完成。",
   "en": "Covers export controls, tariffs, industrial policy and antitrust events that bear on AI chips, memory, equipment and materials. AI-model regulation (e.g. the EU AI Act) is out of scope. Entries are dated and carry an evidence level and what was not verified. The 12 November 2026 review updates selected entries only; other content retains historical dates and complete coverage remains pending."
@@ -943,15 +943,199 @@
      "en": "Follows P18 (the 31 May guidance) and sits alongside P13 (the Affiliates Rule suspension)."
     }
    }
+  },
+  {
+   "id": "P20",
+   "date": "2026-11-23",
+   "region": "US",
+   "kind": "export-control",
+   "title": {
+    "zh": "BIS 将7个实体（含 Megaspeed 系公司）列入实体清单",
+    "en": "BIS adds seven entities, Megaspeed companies among them, to the Entity List"
+   },
+   "summary": {
+    "zh": "11月25日刊登、11月23日生效：MSFusion、PT Megaspeed International、Speedmatrix（马来西亚），Apex Enterprise Solutions、Megaspeed International、Swiftdata（新加坡）与 Megaspeed（泰国）因有将先进计算物项转用于未经授权最终用途或用户的重大风险而列单。凡受 EAR 管辖物项均须许可，按推定拒绝审查。",
+    "en": "Published 25 November, effective 23 November: MSFusion, PT Megaspeed International and Speedmatrix (Malaysia), Apex Enterprise Solutions, Megaspeed International and Swiftdata (Singapore) and Megaspeed (Thailand) were added for significant risk of diverting advanced computing commodities to unauthorised end uses or end users. A licence is needed for all items subject to the EAR, reviewed under a presumption of denial."
+   },
+   "nodes": [
+    "accelerator",
+    "datacenter"
+   ],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "Federal Register: Additions to the Entity List (2026-23999)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+     "type": "primary",
+     "published_at": "2026-11-25",
+     "read_at": "2026-12-28",
+     "locator": "Summary and additions section",
+     "reading_scope": "Summary, grounds and the list of added names; address entries not checked line by line"
+    }
+   ],
+   "caveat": {
+    "zh": "规则只陈述最终用户审查委员会的理由，未列芯片型号、数量或供货方。",
+    "en": "The rule states the review committee’s grounds only; it names no chips, volumes or suppliers."
+   },
+   "links": {
+    "note": {
+     "zh": "与 P19（远程访问规则）和 P22（12月新增）相关。",
+     "en": "Relates to P19 (the remote-access rule) and P22 (the December additions)."
+    }
+   }
+  },
+  {
+   "id": "P21",
+   "date": "2026-12-15",
+   "region": "US",
+   "kind": "export-control",
+   "title": {
+    "zh": "BIS 临时最终规则：背面供电（BSPD）软件与技术及量子相关物项实行全球许可",
+    "en": "BIS interim final rule: worldwide licensing for backside power delivery software and technology, plus quantum items"
+   },
+   "summary": {
+    "zh": "12月15日刊登并生效：新增 ECCN 3D007（专为开发背面供电集成电路设计的软件）与 3E005（开发或生产此类电路的技术，含工艺配方），以新设的“地区稳定”管制理由实行全球许可；同一规则还涵盖大型氦制冷系统、低温 ECAD 软件与超稳定谐振腔。BSPD 管制针对软件与技术，不改变对用该架构生产出的芯片的管制范围。评论截止2027年2月16日。",
+    "en": "Published and effective 15 December: new ECCN 3D007 (software specially designed for developing integrated circuits with backside power delivery) and 3E005 (technology, including process recipes, for developing or producing them) carry a worldwide licence requirement under a new Regional Stability reason for control; the same rule covers large-scale helium refrigeration, cryogenic ECAD software and ultra-stable resonator cavities. The backside power controls apply to software and technology and do not change the scope of controls on chips made with it. Comments are due 16 February 2027."
+   },
+   "nodes": [
+    "fab"
+   ],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "Federal Register: Controls on Critical Quantum and Semiconductor Technologies (2026-25447)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25447.pdf",
+     "type": "primary",
+     "published_at": "2026-12-15",
+     "read_at": "2026-12-28",
+     "locator": "Summary, DATES, background and section D (backside power delivery)",
+     "reading_scope": "Summary, dates, background and section D; the quantum sections and regulatory text were not read in full"
+    }
+   ],
+   "caveat": {
+    "zh": "本站未分析哪些代工工艺或既有合作受影响，也未读全部条文。",
+    "en": "Which foundry processes or existing arrangements are affected was not analysed, and the regulatory text was not read in full."
+   },
+   "links": {}
+  },
+  {
+   "id": "P22",
+   "date": "2026-12-18",
+   "region": "US",
+   "kind": "export-control",
+   "title": {
+    "zh": "BIS 新增47个实体清单条目，多项理由涉及先进芯片与服务器转运",
+    "en": "BIS adds 47 entities to the Entity List, many for diversion of advanced chips and servers"
+   },
+   "summary": {
+    "zh": "12月22日刊登、12月18日生效。列明的理由包括：向未经授权用户转运用于开发“超级智能”技术的先进半导体与服务器（台湾、日本的一批实体）；有转用先进计算物项的重大风险，包括向受关注的远程最终用户提供大量算力（Megaspeed 印尼、Aolani 与 ZData 系公司）；同类转用风险（Novagate Cloud 及其关联公司）；以及为中国研发而转用的风险（中国、马来西亚、新加坡、韩国、台湾的实体，附脚注4，使许可要求及于部分外国生产物项）。许可按推定拒绝审查。部分新增条目涉及其他事由。",
+    "en": "Published 22 December, effective 18 December. Stated grounds include: diverting to unauthorised end users advanced semiconductors and servers used to develop “super intelligence” technology (a group in Taiwan and Japan); significant risk of diverting advanced computing commodities, including providing significant compute to remote end users of concern (Megaspeed Indonesia and the Aolani and ZData companies); similar diversion risk (Novagate Cloud and affiliates); and risk of diversion for China’s research and development (entities in China, Malaysia, Singapore, South Korea and Taiwan, added with footnote 4, which extends the licence requirement to certain foreign-produced items). Licences are reviewed under a presumption of denial. Some additions concern other matters."
+   },
+   "nodes": [
+    "accelerator",
+    "datacenter"
+   ],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "Federal Register: Additions and Revisions to the Entity List (2026-26009)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26009.pdf",
+     "type": "primary",
+     "published_at": "2026-12-22",
+     "read_at": "2026-12-28",
+     "locator": "Summary and grounds for each group of additions",
+     "reading_scope": "Grounds for each group and the start of the list; address and alias entries not checked"
+    }
+   ],
+   "caveat": {
+    "zh": "理由为规则原文表述；本站未对任何实体作独立核查。",
+    "en": "The grounds are the rule’s own wording; no entity was independently checked."
+   },
+   "links": {
+    "note": {
+     "zh": "与 P19（远程访问规则）和 P20 相关。",
+     "en": "Relates to P19 (the remote-access rule) and P20."
+    }
+   }
+  },
+  {
+   "id": "P23",
+   "date": "2026-12-21",
+   "region": "US",
+   "kind": "export-control",
+   "title": {
+    "zh": "国会通过《出口管制现代化法案》（S. 6088）：先进芯片许可、远程访问与芯片安全机制（待总统处理）",
+    "en": "Congress passes the Export Controls Modernization Act (S. 6088): chip licensing, remote access and chip security (awaiting the President)"
+   },
+   "summary": {
+    "zh": "众议院12月21日以331比0通过（参议院此前已一致同意通过）。定稿文本要求：向位于、总部设于或最终母公司设于受关注国家（D:5 国家组及受武器禁运国家，含香港、澳门）的实体提供“涵盖”或“受限”集成电路须许可；批准涵盖芯片许可前15天通报国会，并证明对中国内地与澳门的累计出货不超过对美国国内出货的50%；对受关注国家境内实体（及其他地区的中国军工企业清单实体）的受限芯片许可一律拒绝（总处理性能≥21,000，或 DRAM 带宽≥6,500 GB/s）；颁布后60天内出台远程访问最终规则；150天内认证盟国是否对关键制造设备实施对等管制；一年内要求出口的涵盖芯片产品具备可核验是否被转运的安全机制；民事罚款上限由30万美元提高到120万美元，或由交易额两倍提高到四倍。",
+    "en": "The House passed S. 6088 by 331–0 on 21 December, after the Senate had approved it by unanimous consent. The enrolled text requires a licence to send “covered” or “restricted” integrated circuits to entities located, headquartered or ultimately owned in a country of concern (Country Group D:5 and arms-embargoed countries, including Hong Kong and Macau); 15 days’ notice to Congress before a covered-chip licence is approved, with a certification that aggregate shipments to China and Macau stay within 50% of those to US customers; denial of restricted-chip licences (total processing performance of 21,000 or more, or DRAM bandwidth of 6,500 GB/s or more) to entities in countries of concern and to listed Chinese military companies elsewhere; final remote-access rules within 60 days of enactment; certification within 150 days of whether allies control key chipmaking equipment equivalently; a chip security mechanism able to verify diversion on exported covered products within one year; and a higher civil penalty ceiling, from $300,000 to $1.2 million or from twice to four times the transaction value."
+   },
+   "facts": [
+    {
+     "zh": "涵盖芯片包括 ECCN 3A090/4A090 物项，以及总处理性能≥4,800（性能密度较高者门槛更低）或 DRAM 带宽≥1,400 GB/s、互连带宽≥1,100 GB/s、两者之和≥1,700 GB/s 的芯片，并及于含此类芯片的产品；不含非面向数据中心的产品和非 GPU 类的 CPU。",
+     "en": "Covered chips include ECCN 3A090/4A090 items and chips with total processing performance of 4,800 or more (lower where performance density is high), or DRAM bandwidth of 1,400 GB/s, interconnect bandwidth of 1,100 GB/s or 1,700 GB/s combined, and products containing them; products not designed or marketed for data centres, and CPUs that are not GPUs or similar, are excluded."
+    }
+   ],
+   "nodes": [
+    "accelerator",
+    "datacenter",
+    "equipment",
+    "fab"
+   ],
+   "evidence": "primary-read",
+   "sources": [
+    {
+     "label": "S. 6088, enrolled text (GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+     "type": "primary",
+     "read_at": "2026-12-28",
+     "locator": "Sec. 2; selected clauses of Secs. 3–5",
+     "reading_scope": "Sec. 2 read; equipment-alignment, chip-security and penalty clauses sampled; not read in full"
+    },
+    {
+     "label": "U.S. House Clerk: roll call 382 (21 December 2026)",
+     "url": "https://clerk.house.gov/evs/2026/roll382.xml",
+     "type": "primary",
+     "published_at": "2026-12-21",
+     "read_at": "2026-12-28",
+     "locator": "Vote totals 331–0, 101 not voting"
+    },
+    {
+     "label": "Kharon: Congress passes new export-control legislation",
+     "url": "https://www.kharon.com/brief/chip-export-controls-congress-trump-china",
+     "type": "trade-press",
+     "published_at": "2026-12-22",
+     "read_at": "2026-12-28",
+     "locator": "Senate passage by unanimous consent"
+    },
+    {
+     "label": "Legis1: chip export bill awaits the President",
+     "url": "https://legis1.com/news/chip-export-bill-trump-weighs-after-congress",
+     "type": "trade-press",
+     "read_at": "2026-12-28",
+     "locator": "Presentment on 21 December and deadline of 1 January 2027, citing CNBC"
+    }
+   ],
+   "caveat": {
+    "zh": "截至12月28日未确认成法：白宫通告页未见签署；二手报道称法案12月21日呈送总统，总统须在2027年1月1日前处理（10天，不含周日），逾期不签不否则自动成法。另：检索结果中12月24日（称将签署）与12月27日标题（称任其不签成法）的说法不同，两文均未打开。条款自颁布或经 BIS 后续规则生效。",
+    "en": "Not confirmed as law on 28 December: the White House briefings page showed no signing. Secondary reports say the bill was presented on 21 December and the President has until 1 January 2027 (10 days excluding Sundays), after which it becomes law unless vetoed. Search results differ on his intention (24 December: will sign; a 27 December headline: will let it become law unsigned); neither article was opened. Provisions apply from enactment or through later BIS rules."
+   },
+   "links": {
+    "note": {
+     "zh": "与 P19（远程访问临时规则）和 P12（H200 类许可逐案审查）相关。",
+     "en": "Relates to P19 (the remote-access rule) and P12 (case-by-case review of H200-class licences)."
+    }
+   }
   }
  ],
  "refresh_coverage": {
-  "cutoff": "2026-11-12T11:19:08+00:00",
+  "cutoff": "2026-12-28T10:21:00+00:00",
   "status": "partial",
   "note": {
-   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。 2026-11-13：新增中国10月措施的暂停与延期（P14–P16）与NVIDIA 10-K对H200许可的披露（P17），并更新P11状态。 2026-11-23：新增 BIS 远程访问临时最终规则（P19）。 2026-11-23：补入2026年5月31日 BIS 指南（P18）。",
-   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates. 13 Nov: added China’s October measures with their suspension and extension (P14–P16) and NVIDIA’s 10-K disclosure on the H200 licence (P17), and updated the P11 status. 23 Nov: added the BIS remote-access interim final rule (P19). 23 Nov: added the 31 May 2026 BIS guidance (P18)."
+   "zh": "本轮为有界增量核查；未完成全栏目来源复核，旧条目保留各自日期。 2026-11-13：新增中国10月措施的暂停与延期（P14–P16）与NVIDIA 10-K对H200许可的披露（P17），并更新P11状态。 2026-11-23：新增 BIS 远程访问临时最终规则（P19）。 2026-11-23：补入2026年5月31日 BIS 指南（P18）。 2026-12-28：新增两项实体清单决定（P20、P22）、背面供电规则（P21）与 S. 6088（P23）。",
+   "en": "Bounded incremental review; not all column sources were rechecked. Historical entries retain their own dates. 13 Nov: added China’s October measures with their suspension and extension (P14–P16) and NVIDIA’s 10-K disclosure on the H200 licence (P17), and updated the P11 status. 23 Nov: added the BIS remote-access interim final rule (P19). 23 Nov: added the 31 May 2026 BIS guidance (P18). 28 Dec: added two Entity List actions (P20, P22), the backside power delivery rule (P21) and S. 6088 (P23)."
   },
-  "record": "research/weekly-20261112.json"
+  "record": "research/weekly-20261228.json"
  }
 }

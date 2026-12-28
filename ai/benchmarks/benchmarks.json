@@ -1,6 +1,6 @@
 {
  "version": 1,
- "as_of": "2026-11-23",
+ "as_of": "2026-12-28",
  "scope": {
   "zh": "MLPerf 近三个轮次、系统与CPU基准（MLPerf Storage、InferenceX、SPEC CPU 2026、AgentSysBench）、智能体基准（SWE-bench、Terminal-Bench、OSWorld、GAIA、METR、GDPval、τ-bench、MCP-Atlas、Toolathlon、BrowseComp）以及读基准的问题。不给排名：智能体榜单的领先者在不同聚合站之间互相矛盾，这里只写基准测什么、规模和已知口径问题。厂商自报结果单独标注。 另含综合指数与第一方套件（Artificial Analysis、CursorBench）。",
   "en": "The last three MLPerf rounds, system and CPU benchmarks (MLPerf Storage, InferenceX, SPEC CPU 2026, AgentSysBench), agentic benchmarks (SWE-bench, Terminal-Bench, OSWorld, GAIA, METR, GDPval, τ-bench, MCP-Atlas, Toolathlon, BrowseComp) and questions for reading them. No rankings: agentic leaderboard leaders conflict between aggregators, so this page states what each benchmark measures, its scale and known basis problems. Vendor self-reports are labelled. Also covers composite indexes and first-party suites (Artificial Analysis, CursorBench)."
@@ -714,16 +714,28 @@
   {
    "id": "M10",
    "group": "agentic",
-   "date": null,
+   "date": "2026-11-09",
    "title": {
-    "zh": "Terminal-Bench 2.0",
-    "en": "Terminal-Bench 2.0"
+    "zh": "Terminal-Bench（现行 4.1）",
+    "en": "Terminal-Bench (now 4.1)"
    },
    "summary": {
-    "zh": "89个终端环境任务，涵盖软件工程、生物、安全与游戏，测量智能体在真实命令行中完成任务的能力。",
-    "en": "89 terminal-environment tasks across software engineering, biology, security and gaming, measuring whether an agent can finish real command-line work."
+    "zh": "在真实终端环境中完成任务，测量智能体能否做完命令行工作。2026年7月起改为持续维护的版本化基准：3.0 首发74个任务、覆盖7个领域；4.0（8月28日）重新校准时间、CPU 与内存限额，修复任务并移除8个已饱和或有问题的任务；4.1（11月9日）加固验证器以防奖励作弊。",
+    "en": "Tasks run in a real terminal environment, measuring whether an agent can finish command-line work. Since July 2026 it has been a continuously maintained, versioned benchmark: 3.0 opened with 74 tasks across seven domains; 4.0 (28 August) recalibrated time, CPU and memory limits, fixed tasks and removed eight saturated or problematic ones; 4.1 (9 November) hardened the verifiers against reward hacking."
    },
    "facts": [
+    {
+     "zh": "4.1 用新验证器重新评分了 4.0 的提交，所有分数仍落在此前公布的95%置信区间内。",
+     "en": "4.1 re-graded the 4.0 submissions with the new verifiers and all scores stayed within the previously reported 95% confidence intervals."
+    },
+    {
+     "zh": "4.0 起所有任务的智能体超时统一为8小时。",
+     "en": "From 4.0 every task has a flat 8-hour agent timeout."
+    },
+    {
+     "zh": "此前的 2.0 版有89个任务，涵盖软件工程、生物、安全与游戏（二手来源）；跨版本分数不可比。",
+     "en": "The earlier 2.0 set had 89 tasks across software engineering, biology, security and gaming (secondary sources); scores are not comparable across versions."
+    },
     {
      "zh": "2026年3月至9月的不同快照给出不同领先者与分数（约78%到88%），且大小取决于智能体外壳（harness）而不仅是模型。",
      "en": "Snapshots from March to September 2026 give different leaders and scores (roughly 78% to 88%), and the result depends on the agent harness as well as the model."
@@ -733,8 +745,29 @@
      "en": "Versions are moving: Artificial Analysis’s v4.3 and v5 indexes use Terminal-Bench 4.0 and v5 adds Terminal-Bench-Science, so 2.0 leaderboard scores are not comparable with them."
     }
    ],
-   "evidence": "secondary",
+   "evidence": "primary-read",
    "sources": [
+    {
+     "label": "Terminal-Bench 3.0 (30 July 2026)",
+     "url": "https://www.tbench.ai/news/terminal-bench-3-0",
+     "type": "primary",
+     "published_at": "2026-07-30",
+     "read_at": "2026-12-28"
+    },
+    {
+     "label": "Terminal-Bench 4.0 (28 August 2026)",
+     "url": "https://www.tbench.ai/news/terminal-bench-4-0",
+     "type": "primary",
+     "published_at": "2026-08-28",
+     "read_at": "2026-12-28"
+    },
+    {
+     "label": "Terminal-Bench 4.1 (9 November 2026)",
+     "url": "https://www.tbench.ai/news/terminal-bench-4-1",
+     "type": "primary",
+     "published_at": "2026-11-09",
+     "read_at": "2026-12-28"
+    },
     {
      "label": "Morph: Terminal-Bench 2.0 leaderboard",
      "url": "https://www.morphllm.com/terminal-bench-2",
@@ -752,8 +785,8 @@
     }
    ],
    "caveat": {
-    "zh": "官方榜未打开；快照之间矛盾，故不给排名。",
-    "en": "The official board was not opened; snapshots contradict each other, so no ranking is given."
+    "zh": "版本信息读自发布文章的主要段落；榜单未打开，且各快照互相矛盾，故不给排名；2.0 的任务数与分数区间来自二手来源。",
+    "en": "Version facts are from the main passages of the release posts; the leaderboard was not opened and snapshots contradict each other, so no ranking is given. The 2.0 task count and score range come from secondary sources."
    },
    "links": {
     "terms": [
@@ -849,23 +882,35 @@
   {
    "id": "M13",
    "group": "agentic",
-   "date": null,
+   "date": "2026-11-20",
    "title": {
     "zh": "METR 时间跨度（任务时长）",
     "en": "METR time horizon (task length)"
    },
    "summary": {
-    "zh": "METR 用“模型以50%成功率能完成的人类任务时长”衡量智能体能力：2025年3月论文估计前沿模型约50分钟，自2019年起约每7个月翻倍。",
-    "en": "METR measures agent capability as the human task length a model completes with 50% success: its March 2025 paper put frontier models at about 50 minutes, doubling roughly every seven months since 2019."
+    "zh": "METR 用“模型以50%成功率能完成的人类任务时长”衡量智能体能力：2025年3月论文估计前沿模型约50分钟，自2019年起约每7个月翻倍。2026年11月 METR 增加更难的任务套件 TH2，并称在 TH1.1 与 TH2 合并套件上，时间跨度约每3.6个月翻倍。",
+    "en": "METR measures agent capability as the human task length a model completes with 50% success: its March 2025 paper put frontier models at about 50 minutes, doubling roughly every seven months since 2019. In November 2026 it added a harder task suite, TH2, and reported horizons doubling roughly every 3.6 months on the combined TH1.1 and TH2 suite."
    },
    "facts": [
     {
      "zh": "2026年1月的 Time Horizon 1.1 更新称2023年以来翻倍时间约130.8天（4.3个月）；有二手来源称某模型约719分钟（约12小时）。",
      "en": "The January 2026 Time Horizon 1.1 update puts the post-2023 doubling time at about 130.8 days (4.3 months); one secondary source cites about 719 minutes (about 12 hours) for a model."
+    },
+    {
+     "zh": "TH1.1 有222个任务（最长约30小时），发布一年内即被模型打满；TH2 有36个任务、分12个任务族，同一模型在合并套件上的50%时间跨度低于仅用 TH1.1。仅9%的人类耗时估计直接来自人类基线；METR 担心易运行的容器化评测会高估真实能力。",
+     "en": "TH1.1 has 222 tasks (up to about 30 hours) and was saturated within a year of the original release; TH2 has 36 tasks in 12 families, and any model’s 50% horizon is lower on the combined suite than on TH1.1 alone. Only 9% of human-time estimates come directly from human baselines, and METR warns that easy-to-run containerised evaluations could overestimate real-world capability."
     }
    ],
-   "evidence": "secondary",
+   "evidence": "primary-read",
    "sources": [
+    {
+     "label": "METR: Q4 2026 capability update",
+     "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+     "type": "primary",
+     "published_at": "2026-11-20",
+     "read_at": "2026-12-28",
+     "reading_scope": "Overview and methodology passages, not the whole post"
+    },
     {
      "label": "METR: Measuring AI Ability to Complete Long Tasks (arXiv)",
      "url": "https://arxiv.org/html/2503.14499v1",
@@ -878,8 +923,8 @@
     }
    ],
    "caveat": {
-    "zh": "2026年的数字来自二手来源，未读 METR 官网；“50%时间跨度”意味着该长度任务约一半会失败，不能读作“能独立工作多少小时”；对样本量与人类基线的批评亦存在。",
-    "en": "The 2026 figures are secondary and METR’s own site was not read; a “50% horizon” means about half of tasks of that length fail, so it must not be read as “works unattended for N hours”; critiques about sample size and human baselines exist."
+    "zh": "11月文章只读了概述与方法段落；2026年1月数字来自二手来源。“50%时间跨度”意味着该长度任务约一半会失败，不能读作“能独立工作多少小时”。",
+    "en": "Only the overview and methodology passages of the November post were read, and the January 2026 figures are secondary. A “50% horizon” means about half of tasks of that length fail, so it must not be read as “works unattended for N hours”."
    },
    "links": {
     "terms": [
